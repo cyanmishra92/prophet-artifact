@@ -1,0 +1,22 @@
+# Prophet Artifact Requirements
+# Python 3.8+
+
+# Core dependencies
+torch>=2.0.0
+transformers>=4.35.0
+numpy>=1.21.0
+scipy>=1.7.0
+
+# Data loading
+datasets>=2.14.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# Analysis and visualization
+pandas>=1.5.0
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# Optional: For Sankey diagrams in analyze_experts.py
+# plotly>=5.15.0
